@@ -1,0 +1,20 @@
+# Java
+*.class
+bin/
+
+# Eclipse
+.metadata/
+.settings/
+
+# Build files
+target/
+
+# Sensitive information
+.env
+.env.*
+*.properties
+secrets.txt
+
+# OS files
+.DS_Store
+Thumbs.db
